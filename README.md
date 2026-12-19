@@ -9,20 +9,20 @@ const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         
  async function r(str){
 
-    // a shadow array of numbers 0 through string.length... [0,1,2...str.length]
+    // an array of numbers 0 through string.length... [0,1,2...str.length] forms the basis of random indexes we can select from within any given string.
     var indexes = Array.from(Array(str.length).keys())
 
     // final return value / string
     var shuffled_string = [] 
         
-    // loop for the character length of the text
+    // loop until we've reached the character length of the given string of text.
     while (indexes.length >= 1) {
 
-    // clear the console before reprinting... this creates the visual "growth" effect
+    // clear the console before reprinting the string each iteration... this creates the "text growing" effect
     console.clear();
 
 
-        // OPTIONAL TEXT EFFECT: if you want to print from the end of the string in reverse uncomment this line below -- V 
+        // alternative visual effect: if you want to print from the end of the string in reverse, un-comment this line below -- V 
         // let randomIndex = indexes.length - 1
 
         // generate a random number between 1 and number of characters left un-printed.
