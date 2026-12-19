@@ -28,7 +28,7 @@ var sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         // generate a random number between 0 and number of characters left un-printed.
         let randomIndex = Math.floor(Math.random() * indexes.length);  
         
-        // this is line gets the actual character at the correct index from the original string
+        // match the random index to the character index of the original string.
         let charIndex = indexes[randomIndex] 
 
         // place the randomly selected character at the corresponding index of our final return value / string
