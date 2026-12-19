@@ -5,7 +5,7 @@ Educational Javascript algo to print text (characters) out of order
 
 ```js
 // helper function to pause before printing each character
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+var sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         
  async function r(str){
 
