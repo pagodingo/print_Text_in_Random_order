@@ -25,7 +25,7 @@ var sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         // alternative visual effect: if you want to print from the end of the string in reverse, un-comment this line below -- V 
         // let randomIndex = indexes.length - 1
 
-        // generate a random number between 1 and number of characters left un-printed.
+        // generate a random number between 0 and number of characters left un-printed.
         let randomIndex = Math.floor(Math.random() * indexes.length);  
         
         // this is line gets the actual character at the correct index from the original string
