@@ -31,7 +31,7 @@ var sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         // match the random index to the character index of the original string.
         let charIndex = indexes[randomIndex] 
 
-        // place the randomly selected character at the corresponding index of our final return value / string
+        // place the randomly selected character at the correct index of our final return value / string
         shuffled_string[charIndex] =  str[charIndex]
    
 
