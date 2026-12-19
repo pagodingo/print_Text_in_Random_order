@@ -38,7 +38,7 @@ var sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
         // return the array joined as a string on no spaces.
         console.log(shuffled_string.join(''))
 
-        // remove the character that's been used
+        // remove the index that's been used (out of order).
         indexes.splice(randomIndex,1)
 
         // wait for 5 milliseconds, then continue.
