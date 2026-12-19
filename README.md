@@ -1,7 +1,7 @@
 # print_Text_in_Random_order
 Educational Javascript algo to print text (characters) out of order
 
-
+<img src='./Screencast From 2026-12-19 00-26-00.gif'></img>
 
 ```js
 // helper function to pause before printing each character
